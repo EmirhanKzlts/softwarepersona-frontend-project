@@ -65,13 +65,18 @@ Uygulama, terminalde belirtilen yerel adres üzerinden görüntülenebilir.
 ## Proje Yapısı
 
 ```text
-src/
-├── App.jsx
-├── main.jsx
-└── index.css
-
-public/
-screenshots/
+softwarepersona-frontend-project/
+├── public/
+├── screenshots/
+├── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
 ```
 
 ## Veri Saklama
