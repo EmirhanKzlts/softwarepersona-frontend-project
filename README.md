@@ -1,16 +1,81 @@
-# React + Vite
+# Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React ve Tailwind CSS kullanılarak geliştirilmiş, görevleri yönetmeyi kolaylaştıran basit ve modern bir Todo uygulaması. Uygulama, görevleri tarayıcının LocalStorage alanında saklayarak sayfa yenilendiğinde verilerin korunmasını sağlar.
 
-Currently, two official plugins are available:
+## Özellikler
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Görev Ekleme:** Yeni görevler oluşturabilme.
+- **Görev Listeleme:** Eklenen tüm görevleri görüntüleyebilme.
+- **Görev Düzenleme:** Mevcut görevlerin açıklamalarını güncelleyebilme.
+- **Görev Silme:** İstenmeyen görevleri silebilme.
+- **Tamamlandı İşaretleme:** Görevleri tamamlandı veya aktif olarak işaretleyebilme.
+- **Görev Filtreleme:** Tüm görevleri, aktif görevleri veya tamamlanan görevleri ayrı ayrı görüntüleyebilme.
+- **İlerleme Takibi:** Tamamlanan görevlerin yüzdesini ve toplam görev sayısını görüntüleyebilme.
+- **Veri Saklama:** Görevleri LocalStorage kullanarak tarayıcıda saklayabilme.
+- **Responsive Tasarım:** Farklı ekran boyutlarına uyumlu kullanıcı arayüzü.
 
-## React Compiler
+## Kullanılan Teknolojiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- Tailwind CSS
+- LocalStorage
+- React Hot Toast
+- React Icons
+- Vite
 
-## Expanding the ESLint configuration
+## Ekran Görüntüleri
+<div align="center">
+  <img src="screenshots/frontend-1.png" width="800" />
+  <br />
+  <img src="screenshots/frontend-2.png" width="800" />
+  <br />
+  <img src="screenshots/frontend-3.png" width="800" /> </div>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Kurulum
+
+Projeyi bilgisayarınızda çalıştırmak için aşağıdaki adımları takip edebilirsiniz.
+
+**1. Repoyu klonlayın:**
+
+```bash
+git clone https://github.com/EmirhanKzlts/softwarepersona-frontend-project
+```
+
+**2. Proje klasörüne gidin:**
+
+```bash
+cd softwarepersona-frontend-project
+```
+
+**3. Gerekli paketleri yükleyin:**
+
+```bash
+npm install
+```
+
+**4. Uygulamayı başlatın:**
+
+```bash
+npm run dev
+```
+
+Uygulama, terminalde belirtilen yerel adres üzerinden görüntülenebilir.
+
+## Proje Yapısı
+
+```text
+src/
+├── App.jsx
+├── main.jsx
+└── index.css
+
+public/
+screenshots/
+```
+
+## Veri Saklama
+
+Uygulamada herhangi bir backend veya veritabanı kullanılmamaktadır.
+
+Görevler, tarayıcının LocalStorage özelliği aracılığıyla saklanır. Böylece sayfa yenilense bile eklenen görevler korunur.
