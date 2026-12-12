@@ -82,5 +82,8 @@ softwarepersona-frontend-project/
 ## Veri Saklama
 
 Uygulamada herhangi bir backend veya veritabanı kullanılmamaktadır.
-
 Görevler, tarayıcının LocalStorage özelliği aracılığıyla saklanır. Böylece sayfa yenilense bile eklenen görevler korunur.
+
+## Canlı Demo
+
+[Todo App'i Görüntüle](https://softwarepersona-frontend-project.netlify.app/)
